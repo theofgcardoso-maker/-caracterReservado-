@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+</head>
+<body>
+    <h1 style="color: pink;">Olá, Mundo!</h1>
+    <p style="color: rgb(145, 196, 230);">Lorem ipsum dolor sit amet consectetur adipisicing elit. ,<br> Quidem iste eum nam deleniti sunt. Voluptatem, delectus sequi. Vero, minus adipisci?</p>
+    &lt;Essa é uma TAG&gt;
+
+&dollar; Essa é uma variável
+
+    <p style="color: rgb(50, 87, 73);">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Rem, ipsa eligendi et placeat in autem dolorum perferendis sit omnis amet sunt doloribus itaque, laudantium totam unde veniam alias esse reiciendis quisquam accusantium ea! Similique sit alias, natus dicta facilis sed facere repellat earum nostrum aliquid qui vitae, excepturi, magni quia?</p>
+    &reg; Essa é uma marca registrada
+    &copy; Essa é uma marca de copyright
+
+</body>
+</html>
